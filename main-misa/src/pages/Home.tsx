@@ -8,7 +8,6 @@ import { EVENTS_PREVIEW } from '../data/eventsPreview.ts'
 import {
   IN_KIND_SPONSORS,
   MONETARY_SPONSORS,
-  SPONSORS_EVENT,
   type Sponsor,
 } from '../data/sponsors.ts'
 import teamPhoto from '../assets/photos/team.jpg'
@@ -171,7 +170,7 @@ export default function Home() {
             Our Sponsors
           </h2>
           <p className="home-sponsors__intro" data-reveal>
-            A big thank you to the partners who made {SPONSORS_EVENT} possible
+            A big thank you to the partners who make our events possible
             and keep supporting our students.
           </p>
 
